@@ -1,0 +1,17 @@
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\bin\Debug\net9.0\HospitalSystem.Application.deps.json
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\bin\Debug\net9.0\HospitalSystem.Application.runtimeconfig.json
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\bin\Debug\net9.0\HospitalSystem.Application.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\bin\Debug\net9.0\HospitalSystem.Application.pdb
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\bin\Debug\net9.0\HospitalSystem.Entities.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\bin\Debug\net9.0\HospitalSystem.Entities.pdb
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.csproj.AssemblyReference.cache
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.AssemblyInfoInputs.cache
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.AssemblyInfo.cs
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.csproj.CoreCompileInputs.cache
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\Hospital.CA47ADE6.Up2Date
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\refint\HospitalSystem.Application.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.pdb
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\HospitalSystem.Application.genruntimeconfig.cache
+E:\projects\Console\HospitalSystem\HospitalSystem.Application\obj\Debug\net9.0\ref\HospitalSystem.Application.dll

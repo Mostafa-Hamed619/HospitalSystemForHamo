@@ -1,0 +1,11 @@
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\bin\Debug\net9.0\HospitalSystem.Entities.deps.json
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\bin\Debug\net9.0\HospitalSystem.Entities.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\bin\Debug\net9.0\HospitalSystem.Entities.pdb
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\HospitalSystem.Entities.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\HospitalSystem.Entities.AssemblyInfoInputs.cache
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\HospitalSystem.Entities.AssemblyInfo.cs
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\HospitalSystem.Entities.csproj.CoreCompileInputs.cache
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\HospitalSystem.Entities.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\refint\HospitalSystem.Entities.dll
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\HospitalSystem.Entities.pdb
+E:\projects\Console\HospitalSystem\HospitalSystem.Entities\obj\Debug\net9.0\ref\HospitalSystem.Entities.dll
